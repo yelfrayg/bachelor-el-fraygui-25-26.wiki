@@ -30,5 +30,9 @@
       <td>IaC (Infrastructure as Code)</td>
       <td>Computerinfrastruktur mithilfe von Code anstelle manueller Prozesse und Einstellungen bereitzustellen</td>
     </tr>
+    <tr>
+      <td>PaaS (Platform-as-a-Service)</td>
+      <td>Cloud-Computing-Modell, das Entwicklern eine vollständige Umgebung zur Erstellung, Ausführung und Verwaltung von Anwendungen bietet. Die Infrastruktur wird komplett vom Cloud-Anbieter übernommen</td>
+    </tr>
   </tbody>
 </table>
