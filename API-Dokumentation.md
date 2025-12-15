@@ -28,3 +28,5 @@
 }, {
   ...
 }]
+
+* Client erhält gekürztes JSON:
