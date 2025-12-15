@@ -27,6 +27,6 @@
   "status": "en-route"
 }, {
   ...
-}]
+}]````
 
 * Client erhält gekürztes JSON:
