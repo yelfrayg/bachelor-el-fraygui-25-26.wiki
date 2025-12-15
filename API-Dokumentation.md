@@ -2,7 +2,7 @@
 
 ## Überblick
 
-Für den Vergleich der Backend-Architekturen wird die **AIRLABS API** genutzt. Diese stellt weltweit aktuelle Flugdaten in Echtzeit zur Verfügung und eignet sich insbesondere für Anwendungen mit kontinuierlichem Datenabruf und Echtzeit-Weiterverarbeitung.
+Für den Vergleich der Backend-Architekturen wird die **[AIRLABS API](https://airlabs.co/docs/flights)** genutzt. Diese stellt weltweit aktuelle Flugdaten in Echtzeit zur Verfügung und eignet sich insbesondere für Anwendungen mit kontinuierlichem Datenabruf und Echtzeit-Weiterverarbeitung.
 
 ---
 
