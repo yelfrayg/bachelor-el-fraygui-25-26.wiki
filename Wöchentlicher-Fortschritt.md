@@ -4,3 +4,6 @@
 * 
 * Aufstellen von Design für Website
 * Grundarchitektur festlegen
+
+## KW 51
+* Projektstruktur für Backend festgelegt
