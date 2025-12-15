@@ -1,7 +1,7 @@
 ## [AIRLABS](https://airlabs.co/)
 * `https://airlabs.co/api/v9/flights?api_key=AIRLABS_API_KEY`: Gibt JSON zurück, dass weltweit alle registrierten aktuellen Flüge enthält.
 ### Beispiel Response:
-`[{
+```[{
   "hex": "780695",
   "reg_number": "B-5545",
   "flag": "CN",
@@ -26,4 +26,4 @@
   "status": "en-route"
 }, {
   ...
-}]`
+}]```
