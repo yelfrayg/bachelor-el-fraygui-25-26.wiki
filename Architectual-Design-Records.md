@@ -49,6 +49,8 @@ Ich verwende NodeJS als Laufzeitumgebung.
 ## Konsequenzen
 - Nicht die schnellste und effektivste Option
 
+---
+
 # ADR3: AWS als Cloud-Provider
 
 ## Status
