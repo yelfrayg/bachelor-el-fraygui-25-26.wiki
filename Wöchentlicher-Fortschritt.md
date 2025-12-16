@@ -8,3 +8,4 @@
 ## KW 51
 * Projektstruktur für Backend festgelegt
 * Neue ADRs hinzugefügt
+* Beendigung von Frontend
