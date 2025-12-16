@@ -26,4 +26,25 @@ Ich verwende PostgreSQL als Datenbank und Prisma ORM für den Datenzugriff.
 
 ---
 
-# ADR2
+# ADR2 NodeJS als Laufzeitumgebung
+
+## Status
+Akzeptiert
+
+## Kontext
+Ich benötige eine Laufzeitumgebung, die dazu in der Lage ist, WebSockets aufrechtzuerhalten und Daten zuverlässig und verlustfrei an alle verbundenen Clients zu senden
+
+## Entscheidung
+Ich verwende NodeJS als Laufzeitumgebung.
+
+## Begründung
+- Open-Source und stabil
+- JavaScript Nutzung außerhalb des Browsers
+- Zusätzliche APIs (Netzwerk, HTTP-Anfragen, File Reading, ...)
+
+## Alternativen
+- Bun (schneller, aber keine Unterstützung unter AWS)
+- Deno (nur eingeschränkter Support von AWS)
+
+## Konsequenzen
+- Nicht die schnellste und effektivste Option
