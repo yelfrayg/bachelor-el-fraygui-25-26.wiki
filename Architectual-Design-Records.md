@@ -48,3 +48,27 @@ Ich verwende NodeJS als Laufzeitumgebung.
 
 ## Konsequenzen
 - Nicht die schnellste und effektivste Option
+
+# ADR3: AWS als Cloud-Provider
+
+## Status
+Akzeptiert
+
+## Kontext
+Ich brauche einen Cloud-Anbieter, bei dem ich meine Anwendung serverlos deployen kann.
+
+## Entscheidung
+Ich verwende AWS als Cloud-Provider.
+
+## Begründung
+- Am weitesten verbreitet
+- Einfache Integration
+- Kompatibilität mit Terraform
+
+## Alternativen
+- Google Cloud
+- Microsoft Azure
+
+## Konsequenzen
+- Lernen des AWS Ökosystems
+- Lernen von Terraform Syntax
