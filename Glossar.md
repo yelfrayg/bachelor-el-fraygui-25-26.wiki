@@ -34,5 +34,9 @@
       <td>PaaS (Platform-as-a-Service)</td>
       <td>Cloud-Computing-Modell, das Entwicklern eine vollständige Umgebung zur Erstellung, Ausführung und Verwaltung von Anwendungen bietet. Die Infrastruktur wird komplett vom Cloud-Anbieter übernommen</td>
     </tr>
+    <tr>
+      <td>Terraform</td>
+      <td>IaC-Tool zum lokalen Entwickeln von Funktionen und dem anschließenden Deployment beim Cloud-Provider (ähnlich wie git)</td>
+    </tr>
   </tbody>
 </table>
