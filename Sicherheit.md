@@ -1,4 +1,3 @@
-## Authentifizierung
-## Autorisierung
+## Server-Angriffe
 ## API-Keys & Limits
 ## Sicherheitsmaßnahmen
