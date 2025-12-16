@@ -26,7 +26,7 @@ Ich verwende PostgreSQL als Datenbank und Prisma ORM für den Datenzugriff.
 
 ---
 
-# ADR2 NodeJS als Laufzeitumgebung
+# ADR2: NodeJS als Laufzeitumgebung
 
 ## Status
 Akzeptiert
