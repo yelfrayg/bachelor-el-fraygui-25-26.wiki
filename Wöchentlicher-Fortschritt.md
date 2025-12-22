@@ -8,3 +8,4 @@
 * Projektstruktur für Backend festgelegt
 * Neue ADRs hinzugefügt
 * Beendigung von Frontend
+* Anbindung DB für Serverlösung
