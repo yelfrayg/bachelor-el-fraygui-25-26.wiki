@@ -10,6 +10,6 @@
 * Beendigung von Frontend
 * Anbindung DB für Serverlösung
 
-# KW 52
+## KW 52
 * Backend Handler und Services erstellt
 * Session Timeout fertig um API Kosten zu minimieren
