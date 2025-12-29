@@ -13,3 +13,7 @@
 ## KW 52
 * Backend Handler und Services erstellt
 * Session Timeout fertig um API Kosten zu minimieren
+* Grundstruktur umgesetzt auf Server
+
+## KW1
+* Umsetzung von Architektur bei AWS
