@@ -17,3 +17,4 @@
 
 ## KW1
 * Umsetzung von Architektur bei AWS
+* Umstellen von Self-envoking Lambda auf SQS
