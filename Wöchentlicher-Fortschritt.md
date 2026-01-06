@@ -12,7 +12,7 @@
 
 ## KW 52
 * Backend Handler und Services erstellt
-* Session Timeout fertig um API Kosten zu minimieren
+* Session Timeout fertig um API Kosten zu minimieren (Frontend)
 * Grundstruktur umgesetzt auf Server
 
 ## KW 1
@@ -21,3 +21,4 @@
 * Fertigstellung Theorieteil in schriftlicher Ausarbeitung
 
 ## KW 2
+* Beginn von Tests
