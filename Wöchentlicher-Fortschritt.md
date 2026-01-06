@@ -15,6 +15,9 @@
 * Session Timeout fertig um API Kosten zu minimieren
 * Grundstruktur umgesetzt auf Server
 
-## KW1
+## KW 1
 * Umsetzung von Architektur bei AWS
 * Umstellen von Self-envoking Lambda auf SQS
+* Fertigstellung Theorieteil in schriftlicher Ausarbeitung
+
+## KW 2
