@@ -21,4 +21,4 @@
 * Fertigstellung Theorieteil in schriftlicher Ausarbeitung
 
 ## KW 2
-* Beginn von Tests
+* Beginn von Tests und Messungen
