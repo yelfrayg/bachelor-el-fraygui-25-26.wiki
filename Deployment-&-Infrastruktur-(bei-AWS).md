@@ -2,7 +2,7 @@
 - Code wird in VSCode geschrieben
 - Hauptprogrammiersprache: JavaScript
 - Versionierungstool: Git
-- Konfiguraton über Umgebungsvariablen (`.env`)
+- Konfiguraton über Umgebungsvariablen (`.env`-Datei)
 
 ## Deployment Prozess
 - **Terraform** _Infrastruture as Code_-Tool genutzt
@@ -22,4 +22,19 @@
 4. Automatische Bereitstellung der Services/Infrastruktur in AWS
 
 ## Infrastruktur
-- ...
+### Lambda
+- Ausführung der eigentlichen Backend-Logik
+- Essenzieller Baustein der serverlosen Architektur 
+### SQS
+- Zeitgesteuerter Abruf von Flugdaten
+- Message Broker
+- Entkopplung von Datenbeschaffung und Datenverbreitung
+### API Websocket Gateway
+- Öffentliche Schnittstelle für Clients zum Backend
+- Verwaltung von Websocket Verbindungen (Verbindung + Trennung + Datenwiedergabe)
+### DynamoDB
+- Speicherung von aktiven Verbindungen (`connectionId`)
+- Extrem schneller, skalierbarer Zugriff
+### CloudWatch
+- Logging und Monitoring (ähnlich wie Konsole bei VS Code)
+- Analyse von Fehlern
