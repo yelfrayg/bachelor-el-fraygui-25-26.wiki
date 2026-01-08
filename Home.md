@@ -1,1 +1,26 @@
-Welcome to the bachelor-el-fraygui-25-26 wiki!
+# Hallo und willkommen im Wiki von Projekt [aurora](https://yasabi04.github.io/bachelor-el-fraygui-25-26/frontend/)!✈️
+
+## 1. Kurze Einführung
+Dieses Wiki dokumentiert Projekt aurora und dient als zentrale Wissensbasis für die Entwicklung, Nutzung und Interaktion!
+
+## 2. Schnelleinstieg
+### Neu hier?
+Dieses Projekt ist Bestandteil meiner Bachelorarbeit und vergleicht zwei Backend-Architekturen auf theoretischer Ebene:
+* **Serverlose Lösung** auf Basis von AWS
+* **Klassische Serverlösung** mit einem lokalen NOdeJS-Server
+Die entwickelte Anwendung ist ein Flugtracker, der den aktuellen Flugverkehr über Europa abbildet. Fluginformationen werden regelmäßig von einer externen API abgerufen und in Echtzeit an verbundene Clients weitergeleitet und auf einer interaktiven Karte dargestellt.
+
+## 3. Zentrale Themen
+### Grundlagen
+* Projektidee und Zielsetzung
+* Architekturüberblick
+### Technik
+* API-Integration
+* Backend-Architektur
+* Deployment und Infrastruktur
+
+## 4. Aktuelle Inhalte
+TODO
+
+## 5. Credits
+Danke an [AIRLABS](https://airlabs.co/) für die Bereitstellung der Flugdaten!
