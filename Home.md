@@ -1,7 +1,10 @@
 # Hallo und willkommen im Wiki von Projekt [aurora](https://yasabi04.github.io/bachelor-el-fraygui-25-26/frontend/)!✈️
 
-## 1. Kurze Einführung
+## 0. Kurze Einführung
 Dieses Wiki dokumentiert Projekt aurora und dient als zentrale Wissensbasis für die Entwicklung, Nutzung und Interaktion!
+
+## 1. Forschungsfrage
+> Server vs. Serverless - Vergleich einer Server-basierten und serverlosen Architektur anhand von Echtzeit-Flugdaten
 
 ## 2. Schnelleinstieg
 ### Neu hier?
