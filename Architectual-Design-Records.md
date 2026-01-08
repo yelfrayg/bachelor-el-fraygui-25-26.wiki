@@ -74,3 +74,27 @@ Ich verwende AWS als Cloud-Provider.
 ## Konsequenzen
 - Lernen des AWS Ökosystems
 - Lernen von Terraform Syntax
+
+---
+
+# ADR4: DynamoDB als Key-Value Datenbank
+
+## Status
+Akzeptiert
+
+## Kontext
+Ich brauche eine Datenbank in der ich serverlos bestehende aktive Nutzerverbindungen speichern kann.
+
+## Entscheidung
+Ich verwende DynamoDB.
+
+## Begründung
+- Schneller, einfacher Zugriff im einstelligen Millisekunden-Bereich
+- Einfache Integration
+
+## Alternativen
+- S3-Buckets
+- AWS RDS
+
+## Konsequenzen
+- Neue Syntax
