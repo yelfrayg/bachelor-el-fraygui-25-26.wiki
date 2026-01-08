@@ -5,6 +5,7 @@ Dieses Wiki dokumentiert Projekt aurora und dient als zentrale Wissensbasis für
 
 ## 1. Thema und Forschungsfrage
 > Server vs. Serverless - Vergleich einer Server-basierten und serverlosen Architektur anhand von Echtzeit-Flugdaten
+---
 > Wie unterscheiden sich klassische Serverarchitekturen und serverlose Cloud-Deployments bei der Implementierung eventgesteuerter Systeme?
 
 ## 2. Schnelleinstieg
