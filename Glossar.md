@@ -36,7 +36,11 @@
     </tr>
     <tr>
       <td>Terraform</td>
-      <td>IaC-Tool zum lokalen Entwickeln von Funktionen und dem anschließenden Deployment beim Cloud-Provider (ähnlich wie git)</td>
+      <td>IaC-Tool zum lokalen Entwickeln von Funktionen und dem anschließenden Deployment beim Cloud-Provider (ähnlich wie Git)</td>
+    </tr>
+    <tr>
+      <td>SAM (Serverless Application Model)</td>
+      <td>Tool von AWS um lokal und ohne Deloyment Lambda-Funktionen zu testen</td>
     </tr>
   </tbody>
 </table>
