@@ -22,3 +22,7 @@
 
 ## KW 2
 * Beginn von Tests und Messungen
+* Feature: Nutzer können im Frontend nach einzelnen Flügen suchen
+* Feature: Nutzer können nach Flugstrecken filtern
+
+## KW 3
