@@ -14,6 +14,7 @@
 * Backend Handler und Services erstellt
 * Session Timeout fertig um API Kosten zu minimieren (Frontend)
 * Grundstruktur umgesetzt auf Server
+* Fertigstellung Einführung schriftliche Ausarbeitung
 
 ## KW 1
 * Umsetzung von Architektur bei AWS
@@ -26,3 +27,4 @@
 * Feature: Nutzer können nach Flugstrecken filtern
 
 ## KW 3
+* Fertigstellung Theorieteil schriftliche Ausarbeitung
