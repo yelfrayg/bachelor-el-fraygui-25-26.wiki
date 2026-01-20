@@ -10,9 +10,9 @@ Dieses Wiki dokumentiert Projekt aurora und dient als zentrale Wissensbasis für
 
 ## 2. Schnelleinstieg
 ### Neu hier?
-Dieses Projekt ist Bestandteil meiner Bachelorarbeit und vergleicht zwei Backend-Architekturen auf theoretischer Ebene:
+Dieses Projekt ist Bestandteil meiner Bachelorarbeit und vergleicht zwei Backend-Architekturen auf theoretischer und größtenteils praktischer Ebene:
 * **Serverlose Lösung** auf Basis von AWS
-* **Klassische Serverlösung** mit einem lokalen NOdeJS-Server
+* **Klassische Serverlösung** mit einem NodeJS-Server
 Die entwickelte Anwendung ist ein Flugtracker, der den aktuellen Flugverkehr über Europa abbildet. Fluginformationen werden regelmäßig von einer externen API abgerufen und in Echtzeit an verbundene Clients weitergeleitet und auf einer interaktiven Karte dargestellt.
 
 ## 3. Zentrale Themen
