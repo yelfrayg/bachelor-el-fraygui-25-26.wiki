@@ -28,3 +28,7 @@
 
 ## KW 3
 * Fertigstellung Theorieteil schriftliche Ausarbeitung
+* Hinzufügen von Rate-Limiting auf Server und AWS
+
+## KW 4
+* Backend-seitiges Beenden der Verbindung (AWS und Server)
