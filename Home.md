@@ -29,3 +29,6 @@ TODO
 
 ## 5. Credits
 Danke an [AIRLABS](https://airlabs.co/) für die Bereitstellung der Flugdaten!
+
+## Links
+* [Figma Board](https://www.figma.com/board/OkmNPprbgXIAHne42k12TY/Bachelor-FigJam?node-id=0-1&t=Lq1qyZc1ucwgXto1-1)
