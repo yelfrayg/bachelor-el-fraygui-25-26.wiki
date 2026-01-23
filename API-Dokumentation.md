@@ -73,7 +73,10 @@ Gründe für diese Reduktion sind:
   "flight_iata": "FM9429",
   "lat": 28.397377,
   "lng": 115.1008,
-  "alt": 7078
+  "alt": 7078,
+  "dir": 73.2,
+  "dep_iata": "ARN",
+  "arr_iata": "STN",
 }
 ```
 
