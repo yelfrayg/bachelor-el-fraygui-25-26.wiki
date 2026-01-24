@@ -31,4 +31,5 @@
 * Hinzufügen von Rate-Limiting auf Server und AWS
 
 ## KW 4
-* Backend-seitiges Beenden der Verbindung (AWS und Server)
+* Backend-seitiges Trennen der Verbindung nach x Sekunden (AWS und Server)
+* Fertigstellung Praxisteil Bachelorarbeit
