@@ -33,3 +33,7 @@
 ## KW 4
 * Backend-seitiges Trennen der Verbindung nach x Sekunden (AWS und Server)
 * Fertigstellung Praxisteil Bachelorarbeit
+
+# KW 5
+* Ergebnisse von Vergleich wurden dokumentiert
+* Überarbeitung von Flugfilterlogik
