@@ -35,5 +35,7 @@
 * Fertigstellung Praxisteil Bachelorarbeit
 
 ## KW 5
+* Start Ergebnisse und Fazit
 * Ergebnisse von Vergleich wurden dokumentiert
 * Überarbeitung von Flugfilterlogik
+* Anfang Glossar
