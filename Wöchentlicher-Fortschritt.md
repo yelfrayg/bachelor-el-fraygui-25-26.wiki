@@ -33,9 +33,10 @@
 ## KW 4
 * Backend-seitiges Trennen der Verbindung nach x Sekunden (AWS und Server)
 * Fertigstellung Praxisteil Bachelorarbeit
+* Anfang Glossar
 
 ## KW 5
 * Start Ergebnisse und Fazit
 * Ergebnisse von Vergleich wurden dokumentiert
 * Überarbeitung von Flugfilterlogik
-* Anfang Glossar
+* Flugfilter jetzt auch für Stadtnamen
