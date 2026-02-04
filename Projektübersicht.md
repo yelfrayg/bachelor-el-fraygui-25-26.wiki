@@ -9,6 +9,4 @@ Serverless Computing verspricht dagegen eine Reihe von Vorteilen. Die automatisc
 
 * Backend-Entwickler
 * Technikinteressierte
-
-## Szenarien
-## Abgrenzung
+* Luftfahrtinteressierte
