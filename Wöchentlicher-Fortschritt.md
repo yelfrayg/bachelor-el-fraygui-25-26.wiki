@@ -40,3 +40,8 @@
 * Ergebnisse von Vergleich wurden dokumentiert
 * Überarbeitung von Flugfilterlogik
 * Flugfilter jetzt auch für Stadtnamen
+
+## KW 6
+* Selbstständigkeitserklärung
+* Teilen von Flug über Flugpanel, nicht mehr über Controls
+* Beendigung von Bachelorarbeit
