@@ -45,3 +45,4 @@
 * Selbstständigkeitserklärung
 * Teilen von Flug über Flugpanel, nicht mehr über Controls
 * Beendigung von Bachelorarbeit
+* Aufräumen und Auslagerung von Code
